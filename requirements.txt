@@ -1,0 +1,6 @@
+keras>=3.0.0
+keras-kinetic>=0.1.0
+jax>=0.4.20
+tensorflow>=2.16.0
+pandas>=2.0.0
+python-dotenv>=1.0.0

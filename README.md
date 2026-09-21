@@ -31,15 +31,23 @@ Demonstrates how to adapt a standard Keras structured data classification pipeli
 
 ### 1. Install Dependencies
 
-Ensure you have Python 3.10+ installed, then install the required packages:
+Ensure you have Python 3.10+ installed, then install the dependencies:
 
 ```bash
-pip install keras-kinetic keras jax tensorflow pandas
+# Using requirements.txt
+pip install -r requirements.txt
+
+# Or install in editable mode with development tools
+pip install -e ".[dev]"
 ```
 
 ### 2. Configure Cluster Settings
 
-Before launching jobs to TPU clusters, configure your target accelerator and cluster name in the script or via environment settings:
+Copy the example environment file and configure your cluster name:
+
+```bash
+cp .env.example .env
+```
 
 In [`examples/heart_disease_kinetic.py`](examples/heart_disease_kinetic.py):
 ```python
